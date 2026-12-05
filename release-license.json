@@ -1,0 +1,16 @@
+{
+  "version": "0.9.0",
+  "status": "approved",
+  "legacyMitCommit": "23e6e404ab9070c09db607edf1bef984a4a633ef",
+  "engineLicense": "proprietary",
+  "notices": {
+    "LICENSE": "d199110eaefa7045f395db729e8ea8950b2c2d5c9c4671572d2f1b5b2562d617",
+    "RELEASE-LICENSING.md": "141a3ad41aac5343a2bc6211bc16139d0d223182204f98f5a256ce2539ba5d89",
+    "third-party-licenses/Engine-MIT.md": "3c80413800e6803a2fcea62613e8d83f9c0636ec77be91a9fd339cda17ba8ddc",
+    "third-party-licenses/Cesium.md": "721844bc0cdaa9b1a9a145dbca1f981e2de15a7e200a5d1fd9f5f1eed8e5d030",
+    "third-party-licenses/ChakraPetch.txt": "4a1d840eb0b2df8553804d844960a15773ca5af5d5c9803745307db8c617540b",
+    "third-party-licenses/JetBrainsMono.txt": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+    "third-party-licenses/SQL.js.txt": "60a3f6e4d7b29b4321359e683b36cf198d24f58e24582070f56e6fa89d5ee2be",
+    "third-party-licenses/Vite.md": "a77a1c089806b39ad339535bdf3677f636c91d96693e8ad7b11fe733f650ea64"
+  }
+}
